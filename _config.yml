@@ -1,0 +1,9 @@
+title: Shoreform Support
+description: Support, help, and privacy information for Shoreform.
+url: "https://cklukas.github.io"
+baseurl: "/shoreform-support"
+theme: minima
+markdown: kramdown
+header_pages:
+  - index.md
+  - privacy.md
