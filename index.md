@@ -11,11 +11,11 @@ Shoreform runs from the menu bar on macOS 26 or later.
 
 ## Support
 
-If you need help, please open a support request here:
+If you need help, please send an email to:
 
-- [GitHub Issues](https://github.com/cklukas/shoreform-support/issues)
+- [christian.klukas@gmail.com](mailto:christian.klukas@gmail.com)
 
-When reporting a problem, include:
+In your email, please include:
 
 - macOS version
 - Shoreform version, shown under **About Shoreform**
@@ -66,7 +66,7 @@ Read the full [Privacy Policy](./privacy.html).
 
 ## Contact
 
-For support or privacy questions, use [GitHub Issues](https://github.com/cklukas/shoreform-support/issues).
+For support or privacy questions, email [christian.klukas@gmail.com](mailto:christian.klukas@gmail.com).
 
 _Last updated: July 26, 2026_
 

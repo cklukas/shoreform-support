@@ -63,9 +63,7 @@ You can:
 
 ## Contact
 
-For privacy questions, please open an issue:
-
-- [https://github.com/cklukas/shoreform-support/issues](https://github.com/cklukas/shoreform-support/issues)
+For privacy questions, email [christian.klukas@gmail.com](mailto:christian.klukas@gmail.com).
 
 ## Navigation
 
